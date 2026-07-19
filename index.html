@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICAN GIST | Tuesday June 23rd, 2026</title>
+    <link rel="stylesheet" href="./index.css">
+
+    <!-- Tailwind CSS - Utility-first framework for rapid styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config: Custom colors, fonts, animations -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'gist-dark': '#0a0a0f',
+                        'gist-navy': '#0f172a',
+                        'gist-gold': '#d4af37',
+                        'gist-gold-light': '#f0d878',
+                        'gist-red': '#c41e3a',
+                        'gist-cream': '#faf8f5',
+                        'gist-gray': '#1e1e2e',
+                        'gist-card': '#16162a',
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+                        'pulse-gold': 'pulseGold 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        pulseGold: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.6' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gist-dark text-gray-100 font-sans antialiased">
+    <div class="date-banner text-gist-dark py-2.5 px-4 text-center">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-3">
+            <i class="fas fa-calendar-alt text-lg"></i>
+            <span class="font-serif font-bold text-lg sm:text-xl tracking-wide">
+                Tuesday, June 23rd, 2026
+            </span>
+            <span class="hidden sm:inline text-sm font-medium opacity-70">|</span>
+            <span class="hidden sm:inline text-sm font-medium opacity-70">
+                Your Daily Dose of African Stories
+            </span>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- NAVIGATION BAR - Sticky, follows user on scroll                -->
+    <!-- ============================================================ -->
+    <nav class="sticky top-0 z-50 bg-gist-dark/95 backdrop-blur-md border-b border-gist-gold/20 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+
+                <!-- Logo / Brand -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 bg-gist-gold rounded-lg flex items-center justify-center shadow-lg shadow-gist-gold/20">
+                        <span class="text-gist-dark font-serif font-bold text-xl">BCN</span>
+                    </div>
+                    <span class="font-serif font-bold text-2xl tracking-wider brand-gradient">
+                        AFRICAN GIST
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <!-- These jump to each category section using anchor links -->
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="#blogs" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Blogs</a>
+                    <a href="#fashion" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Fashion</a>
+                    <a href="#documentary" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Documentary</a>
+                    <a href="#culture" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Culture</a>
+                    <a href="#weather" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Weather</a>
+                    <a href="#agriculture" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Agriculture</a>
+                    <a href="#musics" class="text-sm font-medium text-gray-300 hover:text-gist-gold transition-colors">Musics</a>
+                </div>
+
+                <!-- Right side: Search + Social + Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <button class="text-gray-400 hover:text-gist-gold transition-colors p-2" title="Search">
+                        <i class="fas fa-search text-lg"></i>
+                    </button>
+                    <div class="hidden md:flex items-center gap-2.5">
+                        <a href="#" class="w-8 h-8 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <button id="mobileMenuBtn" class="lg:hidden text-gray-400 hover:text-gist-gold p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================================ -->
+    <!-- MOBILE SLIDE-IN MENU                                         -->
+    <!-- ============================================================ -->
+    <div id="mobileMenu" class="mobile-menu fixed inset-y-0 right-0 w-80 bg-gist-navy z-50 shadow-2xl border-l border-gist-gold/20">
+        <div class="p-6 relative">
+            <button id="closeMobileMenu" class="absolute top-4 right-4 text-gray-400 hover:text-gist-gold w-8 h-8 flex items-center justify-center">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div class="mt-14 flex flex-col gap-5">
+                <p class="text-xs font-bold text-gist-gold uppercase tracking-widest mb-2">Categories</p>
+                <a href="#blogs" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-blog w-5"></i> Blogs</a>
+                <a href="#fashion" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-tshirt w-5"></i> Fashion</a>
+                <a href="#documentary" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-film w-5"></i> Documentary</a>
+                <a href="#culture" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-landmark w-5"></i> Culture</a>
+                <a href="#weather" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-cloud-sun w-5"></i> Weather</a>
+                <a href="#agriculture" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-seedling w-5"></i> Agriculture</a>
+                <a href="#musics" class="text-lg font-medium text-gray-300 hover:text-gist-gold flex items-center gap-3"><i class="fas fa-music w-5"></i> Musics</a>
+                <div class="border-t border-gist-gold/10 pt-5 mt-2">
+                    <p class="text-xs font-bold text-gist-gold uppercase tracking-widest mb-3">Connect</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- HERO SECTION - Mary Anderson Portrait + Welcome                -->
+    <!-- ============================================================ -->
+    <section class="relative min-h-[85vh] flex items-center overflow-hidden">
+        <!-- Background: Mary's Portrait -->
+        <div class="absolute inset-0">
+            <img src="../images/120314.jpg" alt="Mary Anderson - Founder of African Gist" 
+                    class="w-full h-full object-cover object-top">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="max-w-3xl">
+                <!-- Live indicator -->
+                <div class="inline-flex items-center gap-2 bg-gist-gold/20 border border-gist-gold/40 rounded-full px-4 py-1.5 mb-6">
+                    <span class="w-2 h-2 bg-gist-red rounded-full animate-pulse"></span>
+                    <span class="text-gist-gold text-sm font-semibold tracking-wider uppercase">Live Updates</span>
+                </div>
+
+                <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
+                    Africa's Voice, <br>
+                    <span class="brand-gradient">Your Stories</span>
+                </h1>
+
+                <p class="text-lg sm:text-xl text-gray-300 leading-relaxed mb-8 max-w-2xl">
+                    Welcome to <strong class="text-gist-gold">AFRICAN GIST</strong>  curated by <strong class="text-white">CHIAMAKA BLESSING</strong>. 
+                    From the runways of Lagos to the farms of Kenya, from Nollywood documentaries to Afrobeats anthems, 
+                    we bring you Africa unfiltered.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#blogs" class="inline-flex items-center gap-2 bg-gist-gold text-gist-dark font-bold px-8 py-4 rounded-lg hover:bg-gist-gold-light transition-all shadow-lg shadow-gist-gold/20">
+                        <span>Explore Categories</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="#newsletter" class="inline-flex items-center gap-2 border-2 border-gist-gold/50 text-gist-gold font-semibold px-8 py-4 rounded-lg hover:bg-gist-gold/10 transition-all">
+                        <span>Subscribe</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="mt-12 flex flex-wrap gap-8 sm:gap-12 border-t border-white/10 pt-8">
+                    <div>
+                        <div class="text-3xl font-bold text-gist-gold">7</div>
+                        <div class="text-sm text-gray-400">Categories</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gist-gold">500+</div>
+                        <div class="text-sm text-gray-400">Stories</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gist-gold">54</div>
+                        <div class="text-sm text-gray-400">Countries</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gist-gold">50K</div>
+                        <div class="text-sm text-gray-400">Readers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll hint -->
+        <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-gist-gold text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CATEGORY QUICK NAV PILLS                                     -->
+    <!-- ============================================================ -->
+    <section class="bg-gist-navy border-y border-gist-gold/10 py-5 sticky top-16 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-3 overflow-x-auto pb-1 scrollbar-hide">
+                <span class="text-xs font-bold text-gist-gold uppercase tracking-widest whitespace-nowrap mr-1">Jump to:</span>
+                <a href="#blogs" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-blog mr-1.5"></i>Blogs</a>
+                <a href="#fashion" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-tshirt mr-1.5"></i>Fashion</a>
+                <a href="#documentary" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-film mr-1.5"></i>Documentary</a>
+                <a href="#culture" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-landmark mr-1.5"></i>Culture</a>
+                <a href="#weather" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-cloud-sun mr-1.5"></i>Weather</a>
+                <a href="#agriculture" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-seedling mr-1.5"></i>Agriculture</a>
+                <a href="#musics" class="cat-badge whitespace-nowrap px-5 py-2 bg-gist-card rounded-full text-sm font-medium text-gray-300 border border-gist-gold/20 hover:bg-gist-gold hover:text-gist-dark"><i class="fas fa-music mr-1.5"></i>Musics</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- MAIN CONTENT: ALL CATEGORY SECTIONS                            -->
+    <!-- Each section uses CSS Flexbox for the card layout              -->
+    <!-- ============================================================ -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- ==================== CATEGORY 1: BLOGS ==================== -->
+        <section id="blogs" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-blog text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Blogs</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://medium.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <!-- FLEXBOX ROW: 3 cards side by side on desktop, stack on mobile -->
+            <div class="flex flex-col md:flex-row gap-6">
+                <!-- Card 1 -->
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&h=400&fit=crop" 
+                             alt="Blog Writing" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-gold text-gist-dark text-xs font-bold px-3 py-1 rounded-full">Featured</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            The Rise of African Digital Storytelling
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            How bloggers across Nigeria, Kenya, and South Africa are reshaping the narrative of the continent through personal essays, investigative journalism, and viral social commentary that reaches millions daily.
+                        </p>
+                        <a href="https://medium.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Medium <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&h=400&fit=crop" 
+                             alt="Writing Desk" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Guide</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            How to Start a Blog in Africa: The Complete 2026 Guide
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            From choosing your niche and hosting platform to monetization strategies tailored for the African market. Everything you need to launch your voice into the digital space this year.
+                        </p>
+                        <a href="https://wordpress.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on WordPress <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=400&fit=crop" 
+                             alt="Blog Community" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">Community</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            10 African Bloggers You Should Be Following Right Now
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Meet the writers who are defining the African blogosphere — covering everything from tech and feminism to food and travel. These voices are shaping conversations across the continent.
+                        </p>
+                        <a href="https://substack.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Substack <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 2: FASHION ==================== -->
+        <section id="fashion" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-tshirt text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Fashion</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://vogue.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&h=400&fit=crop" 
+                             alt="African Fashion" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full">Runway</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Lagos Fashion Week 2026: The Designers Who Stole the Show
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            From Deola Sagoe's avant-garde silhouettes to emerging talents reimagining Ankara prints, this year's Lagos Fashion Week proved that African design is leading global trends.
+                        </p>
+                        <a href="https://vogue.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Vogue <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&h=400&fit=crop" 
+                             alt="African Prints" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Trends</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Why Kente and Ankara Are Dominating Global Red Carpets in 2026
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            From the Met Gala to the Cannes Film Festival, African textiles have become the statement choice for celebrities worldwide. We explore the cultural significance behind the trend.
+                        </p>
+                        <a href="https://harpersbazaar.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Harper's Bazaar <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=400&fit=crop" 
+                             alt="Fashion Shopping" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-gold text-gist-dark text-xs font-bold px-3 py-1 rounded-full">Business</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            The Business of African Fashion: A $15 Billion Industry
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            With e-commerce platforms booming and diaspora demand surging, African fashion is no longer just cultural expression — it's big business. Here's how designers are scaling globally.
+                        </p>
+                        <a href="https://businessoffashion.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on BOF <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 3: DOCUMENTARY ==================== -->
+        <section id="documentary" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-film text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Documentary</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://netflix.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&h=400&fit=crop" 
+                             alt="Documentary Film" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-red text-white text-xs font-bold px-3 py-1 rounded-full">Netflix</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            "The African Renaissance": Netflix's Most Ambitious Documentary Yet
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Spanning 12 countries and 5 years of filming, this groundbreaking series chronicles the technological, cultural, and political transformation reshaping the continent in real time.
+                        </p>
+                        <a href="https://netflix.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Watch on Netflix <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&h=400&fit=crop" 
+                             alt="Camera Crew" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Nollywood</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Behind the Lens: The Untold Story of Nollywood's Documentary Boom
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Once known only for fiction, Nigeria's film industry is now producing world-class documentaries. We speak to the directors who are putting real African stories on the global stage.
+                        </p>
+                        <a href="https://youtube.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Watch on YouTube <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c1a5c8?w=600&h=400&fit=crop" 
+                             alt="Wildlife Documentary" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">Nature</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Guardians of the Savanna: Kenya's Wildlife Warriors
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            A powerful documentary following Maasai rangers who risk their lives daily to protect endangered species from poachers in the Maasai Mara. A story of courage and conservation.
+                        </p>
+                        <a href="https://bbc.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on BBC <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 4: CULTURE ==================== -->
+        <section id="culture" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-landmark text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Culture</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://smithsonianmag.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&h=400&fit=crop" 
+                             alt="African Culture" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-gold text-gist-dark text-xs font-bold px-3 py-1 rounded-full">Heritage</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            The Ancient Kingdoms of West Africa: A Cultural Deep Dive
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            From the Mali Empire to the Benin Kingdom, explore the rich tapestry of pre-colonial African civilizations that built universities, art, and trade networks centuries before European contact.
+                        </p>
+                        <a href="https://smithsonianmag.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Smithsonian <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544211087-9097e7f6e876?w=600&h=400&fit=crop" 
+                             alt="African Art" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">Art</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Contemporary African Art Takes Over the Venice Biennale
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            This year's Biennale features a record number of African artists, with installations exploring themes of migration, identity, and post-colonial memory that are captivating global audiences.
+                        </p>
+                        <a href="https://artsy.net" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Artsy <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1523527927320-3024c5e46a6a?w=600&h=400&fit=crop" 
+                             alt="African Food" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Cuisine</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Jollof Wars & Beyond: The Politics of African Food Culture
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Why does a rice dish spark international debate? We explore how food has become a powerful symbol of national pride, cultural diplomacy, and identity across West Africa.
+                        </p>
+                        <a href="https://bonappetit.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Bon Appétit <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 5: WEATHER ==================== -->
+        <section id="weather" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-cloud-sun text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Weather</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://weather.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1527482797697-8795b05a13fe?w=600&h=400&fit=crop" 
+                             alt="African Rain" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full">Forecast</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            West Africa Rainy Season 2026: What to Expect
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Meteorologists predict an above-average rainy season for Nigeria, Ghana, and Côte d'Ivoire. Here's your complete guide to preparing for the months ahead, from farming to flood prevention.
+                        </p>
+                        <a href="https://weather.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Weather.com <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&h=400&fit=crop" 
+                             alt="Desert Weather" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full">Climate</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            The Sahara Is Expanding: New Data Reveals Alarming Rate
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Satellite imagery confirms the Sahara Desert is growing southward at an unprecedented rate, threatening farmland and communities across the Sahel region. Scientists weigh in on solutions.
+                        </p>
+                        <a href="https://nationalgeographic.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Nat Geo <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1561484930-998b6a7b22e3?w=600&h=400&fit=crop" 
+                             alt="Cyclone" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-red text-white text-xs font-bold px-3 py-1 rounded-full">Alert</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Cyclone Warning: Southern Africa Braces for Storm Season
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Mozambique, Madagascar, and Malawi are on high alert as meteorological agencies track multiple tropical systems forming in the Indian Ocean. Emergency protocols activated.
+                        </p>
+                        <a href="https://reliefweb.int" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on ReliefWeb <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 6: AGRICULTURE ==================== -->
+        <section id="agriculture" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-seedling text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Agriculture</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://fao.org" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop" 
+                             alt="African Farm" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">Innovation</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Drone Farming Takes Off in Kenya's Rift Valley
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Local startups are deploying AI-powered drones for crop monitoring, pest control, and precision irrigation — cutting costs by 40% and boosting yields for smallholder farmers.
+                        </p>
+                        <a href="https://techcrunch.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on TechCrunch <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?w=600&h=400&fit=crop" 
+                             alt="Cocoa Farm" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-gold text-gist-dark text-xs font-bold px-3 py-1 rounded-full">Export</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Ghana and Côte d'Ivoire Win Historic Cocoa Price Agreement
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            After years of negotiation, the world's top two cocoa producers have secured a living income differential that promises to transform the lives of millions of farming families.
+                        </p>
+                        <a href="https://reuters.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Reuters <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&h=400&fit=crop" 
+                             alt="Sustainable Farming" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-teal-600 text-white text-xs font-bold px-3 py-1 rounded-full">Sustainability</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Regenerative Agriculture: How Rwanda Is Leading the Green Revolution
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            Rwanda's nationwide shift to regenerative farming practices is restoring degraded land, sequestering carbon, and creating a model for climate-smart agriculture across the continent.
+                        </p>
+                        <a href="https://worldbank.org" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on World Bank <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== CATEGORY 7: MUSICS ==================== -->
+        <section id="musics" class="category-section">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gist-gold/20 rounded-xl flex items-center justify-center border border-gist-gold/30">
+                        <i class="fas fa-music text-gist-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold text-white">Musics</h2>
+                        <div class="w-12 h-1 bg-gist-gold mt-1 rounded-full"></div>
+                    </div>
+                </div>
+                <a href="https://spotify.com" target="_blank" class="text-gist-gold text-sm font-medium hover:underline flex items-center gap-1">
+                    View All <i class="fas fa-external-link-alt text-xs"></i>
+                </a>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6">
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&h=400&fit=crop" 
+                             alt="Afrobeats Concert" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">Afrobeats</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Burna Boy Sells Out London Stadium: A New Era for Afrobeats
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            The Nigerian superstar's historic sold-out show at the 80,000-capacity stadium marks the biggest Afrobeats concert in European history. We review the night that changed everything.
+                        </p>
+                        <a href="https://spotify.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Listen on Spotify <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&h=400&fit=crop" 
+                             alt="Music Studio" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-pink-600 text-white text-xs font-bold px-3 py-1 rounded-full">Amapiano</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            Amapiano Goes Global: From Soweto Clubs to Billboard Charts
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            The South African house music subgenre has exploded internationally, with artists like Kabza De Small and DJ Maphorisa headlining festivals from London to Tokyo. The sound of 2026.
+                        </p>
+                        <a href="https://billboard.com" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Read on Billboard <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="gist-card flex-1 bg-gist-card rounded-2xl overflow-hidden border border-gist-gold/10">
+                    <div class="relative h-52 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop" 
+                             alt="Live Music" class="img-zoom w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-gist-gold text-gist-dark text-xs font-bold px-3 py-1 rounded-full">Highlife</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold text-white mb-2 hover:text-gist-gold transition-colors">
+                            The Revival of Highlife: Ghana's Golden Sound Returns
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                            A new generation of Ghanaian artists is blending traditional highlife with modern production, creating a nostalgic yet fresh sound that's captivating both elders and Gen Z listeners.
+                        </p>
+                        <a href="https://apple.com/apple-music" target="_blank" class="read-more text-gist-gold text-sm font-semibold">
+                            Listen on Apple Music <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- NEWSLETTER SECTION - Before Footer                            -->
+    <!-- ============================================================ -->
+    <section id="newsletter" class="bg-gradient-to-r from-gist-gold/20 via-gist-gold/10 to-gist-gold/20 border-y border-gist-gold/20 py-16">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="w-16 h-16 bg-gist-gold/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-gist-gold/30">
+                <i class="fas fa-paper-plane text-gist-gold text-2xl"></i>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Never Miss a Story</h2>
+            <p class="text-gray-400 mb-8 max-w-xl mx-auto">
+                Join <strong class="text-gist-gold">50,000+ readers</strong> who get the best of African blogs, fashion, documentaries, culture, weather, agriculture, and music delivered to their inbox every Tuesday.
+            </p>
+            <form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto" onsubmit="event.preventDefault(); alert('Welcome to African Gist! Mary will send you updates soon.');">
+                <input type="email" placeholder="Enter your email address" 
+                       class="flex-1 px-5 py-4 bg-gist-dark border border-gist-gold/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-gist-gold focus:ring-2 focus:ring-gist-gold/20 transition-all"
+                       required>
+                <button type="submit" class="px-8 py-4 bg-gist-gold text-gist-dark font-bold rounded-lg hover:bg-gist-gold-light transition-colors shadow-lg shadow-gist-gold/20 whitespace-nowrap">
+                    Subscribe
+                </button>
+            </form>
+            <p class="text-xs text-gray-500 mt-4">No spam. Unsubscribe anytime. Your data is safe with us.</p>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- FOOTER                                                        -->
+    <!-- ============================================================ -->
+    <footer class="bg-gist-navy border-t border-gist-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <!-- Brand Column -->
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-4">
+                        <div class="w-9 h-9 bg-gist-gold rounded-lg flex items-center justify-center">
+                            <span class="text-gist-dark font-serif font-bold text-lg">A</span>
+                        </div>
+                        <span class="font-serif font-bold text-xl brand-gradient">AFRICAN GIST</span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Curated by Mary Anderson. Your daily source for authentic African stories across blogs, fashion, documentary, culture, weather, agriculture, and music.
+                    </p>
+                    <div class="flex gap-2.5">
+                        <a href="#" class="w-9 h-9 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-gist-gray flex items-center justify-center text-gray-400 hover:text-gist-gold hover:bg-gist-gold/10 transition-all text-sm"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Categories Column -->
+                <div>
+                    <h4 class="font-bold text-white mb-4 text-sm uppercase tracking-wider">Categories</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#blogs" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Blogs</a></li>
+                        <li><a href="#fashion" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Fashion</a></li>
+                        <li><a href="#documentary" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Documentary</a></li>
+                        <li><a href="#culture" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Culture</a></li>
+                        <li><a href="#weather" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Weather</a></li>
+                        <li><a href="#agriculture" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Agriculture</a></li>
+                        <li><a href="#musics" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Musics</a></li>
+                    </ul>
+                </div>
+                <!-- Quick Links Column -->
+                <div>
+                    <h4 class="font-bold text-white mb-4 text-sm uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">About Mary</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Advertise</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Write for Us</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-gist-gold transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Column -->
+                <div>
+                    <h4 class="font-bold text-white mb-4 text-sm uppercase tracking-wider">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="text-gray-400 text-sm flex items-center gap-3">
+                            <i class="fas fa-envelope text-gist-gold w-4"></i> hello@africangist.com
+                        </li>
+                        <li class="text-gray-400 text-sm flex items-center gap-3">
+                            <i class="fas fa-phone text-gist-gold w-4"></i> +234 800 123 4567
+                        </li>
+                        <li class="text-gray-400 text-sm flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-gist-gold w-4"></i> Lagos, Nigeria
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="border-t border-gist-gold/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-gray-500 text-sm">
+                    © Tuesday, June 23rd, 2026 — African Gist. All rights reserved. Created with ❤️ by Mary Anderson.
+                </p>
+                <div class="flex items-center gap-1 text-gray-500 text-xs">
+                    <span>Powered by</span>
+                    <span class="font-serif font-bold text-gist-gold">African Gist</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- JAVASCRIPT - Interactivity & Mobile Menu                     -->
+    <!-- ============================================================ -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+        closeMobileMenu.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+        });
+
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Navbar shadow on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-xl');
+            } else {
+                nav.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+</body>
+</html>
